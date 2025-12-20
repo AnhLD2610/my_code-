@@ -1,0 +1,8 @@
+{"time":"2025-12-20T13:09:14.326084644Z","level":"INFO","msg":"using version","core version":"0.19.1"}
+{"time":"2025-12-20T13:09:14.326125309Z","level":"INFO","msg":"created symlink","path":"/root/my_code-/exp_scripts/wandb/run-20251220_130914-wcgez67z/logs/debug-core.log"}
+{"time":"2025-12-20T13:09:14.437680114Z","level":"INFO","msg":"created new stream","id":"wcgez67z"}
+{"time":"2025-12-20T13:09:14.43771738Z","level":"INFO","msg":"stream: started","id":"wcgez67z"}
+{"time":"2025-12-20T13:09:14.437735794Z","level":"INFO","msg":"handler: started","stream_id":"wcgez67z"}
+{"time":"2025-12-20T13:09:14.437736007Z","level":"INFO","msg":"writer: Do: started","stream_id":"wcgez67z"}
+{"time":"2025-12-20T13:09:14.437774754Z","level":"INFO","msg":"sender: started","stream_id":"wcgez67z"}
+{"time":"2025-12-20T13:09:15.110028847Z","level":"INFO","msg":"Starting system monitor"}

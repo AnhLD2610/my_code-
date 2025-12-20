@@ -165,7 +165,10 @@ class MIXDataParallelPPOActor(DataParallelPPOActor):
                             on_policy_reshape_pow_exp=self.config.on_policy_reshape_pow_exp,
                             target_probs=data['target_probs'] if 'target_probs' in data else None,
                             loss_remove_token_mean=self.config.loss_remove_token_mean,
-                            loss_remove_clip=self.config.loss_remove_clip
+                            loss_remove_clip=self.config.loss_remove_clip,
+                            # start_modify: conditional off-policy loss
+                            enable_off_policy_mask=data.get('enable_off_policy_mask', None),
+                            # end_modify
                         )
                         pg_loss = ret_dict['pg_loss']
                         off_pg_loss = ret_dict['off_pg_loss']

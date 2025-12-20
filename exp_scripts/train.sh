@@ -16,9 +16,9 @@ export NO_PROXY="127.0.0.1,localhost"
 export VLLM_ATTENTION_BACKEND=XFORMERS
 
 export MODEL_PATH=Elliott/Qwen2.5-Math-7B-16k-think
-export DATA_DIR=$ROOT/data/
+export DATA_DIR=/root/my_code-/data
 export EXP_NAME=LUFFY_TEST
-
+export WANDB_API_KEY="021f6a5d9656cc96377b084a6dce1d236cad3f7e"
 export WANDB_PROJECT="luffy-math-test"
 
 cd $ROOT/luffy/verl/
@@ -38,7 +38,7 @@ python3 -m verl.mix_src.main_mix_ppo \
     actor_rollout_ref.actor.ppo_mini_batch_size=64 \
     actor_rollout_ref.actor.ppo_micro_batch_size=64 \
     actor_rollout_ref.actor.use_dynamic_bsz=True \
-    actor_rollout_ref.actor.ppo_max_token_len_per_gpu=32768 \
+    actor_rollout_ref.actor.ppo_max_token_len_per_gpu=12000 \
     actor_rollout_ref.actor.kl_loss_coef=0.00 \
     actor_rollout_ref.actor.kl_loss_type=low_var_kl \
     actor_rollout_ref.actor.ulysses_sequence_parallel_size=1 \
@@ -65,7 +65,7 @@ python3 -m verl.mix_src.main_mix_ppo \
     trainer.n_gpus_per_node=8 \
     trainer.nnodes=1 \
     trainer.save_freq=50 \
-    trainer.test_freq=10 \
+    trainer.test_freq=0 \
     actor_rollout_ref.actor.use_kl_loss=False \
     actor_rollout_ref.actor.use_sft_prefix_reward=False \
     actor_rollout_ref.rollout.prefix_share_across_samples=False \

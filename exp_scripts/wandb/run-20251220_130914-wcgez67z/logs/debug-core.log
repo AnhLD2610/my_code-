@@ -1,0 +1,7 @@
+{"time":"2025-12-20T13:09:13.381746696Z","level":"INFO","msg":"started logging, with flags","port-filename":"/tmp/tmp6ae71qkg/port-222874.txt","pid":222874,"debug":false,"disable-analytics":false}
+{"time":"2025-12-20T13:09:13.381782751Z","level":"INFO","msg":"FeatureState","shutdownOnParentExitEnabled":false}
+{"time":"2025-12-20T13:09:13.383505301Z","level":"INFO","msg":"Will exit if parent process dies.","ppid":222874}
+{"time":"2025-12-20T13:09:13.383507817Z","level":"INFO","msg":"server is running","addr":{"IP":"127.0.0.1","Port":45391,"Zone":""}}
+{"time":"2025-12-20T13:09:13.567610959Z","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"127.0.0.1:41358"}
+{"time":"2025-12-20T13:09:14.325633164Z","level":"INFO","msg":"handleInformInit: received","streamId":"wcgez67z","id":"127.0.0.1:41358"}
+{"time":"2025-12-20T13:09:14.437721288Z","level":"INFO","msg":"handleInformInit: stream started","streamId":"wcgez67z","id":"127.0.0.1:41358"}

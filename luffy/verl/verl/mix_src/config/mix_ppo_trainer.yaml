@@ -62,6 +62,7 @@ actor_rollout_ref:
     use_sft_prefix_reward: False
     use_sft_reward: False
     use_off_policy_loss: False
+    use_conditional_off_policy: False  # When True: off-policy only for hard prompts (all on-policy failed); When False: off-policy for all
     off_policy_loss_impl: token
     off_policy_cliprange: 0.2
     off_policy_normalize: False

@@ -89,6 +89,9 @@ def compute_token_on_off_policy_loss(
     target_probs=None,
     loss_remove_token_mean=False,
     loss_remove_clip=False,
+    # start_modify: conditional off-policy loss
+    enable_off_policy_mask=None,  # per-sample mask: True = enable off-policy, False = disable
+    # end_modify
 ):
     """Adapted from https://github.com/huggingface/trl/blob/main/trl/trainer/ppo_trainer.py#L1122
 
@@ -190,24 +193,39 @@ def compute_token_on_off_policy_loss(
     #     off_ratio = off_ratio * prefix_mask
     #     # assert ((target_probs > 0) == prefix_mask).all()
     
-    # New: sg(π_θ) = stop gradient of π_θ (DFT-style weight)
-    # off_ratio = π_θ.detach() where π_θ = exp(log_prob)
-    off_ratio = torch.exp(log_prob).detach()  # [bsz, l], stop gradient, always in [0, 1]
+    # L-DFT (Logarithmic DFT): L = -A * (-ln(π_sg)) * π_sg * log_prob
+    # Gradient weight = -ln(π), which:
+    #   - Approaches 0 when π → 1 (already learned, reduce gradient)
+    #   - Increases when π is low (needs learning, stronger gradient)
+    # This prevents entropy collapse by reducing force on high-confidence tokens
+    pi_theta_frozen = torch.exp(log_prob).detach()  # sg(π_θ), [bsz, l], always in [0, 1]
+    
+    # Logarithmic weight: -log(π) = -log_prob (simplified, no exp->log round trip)
+    inf_weight = (-log_prob).detach()  # sg(-log_prob), → 0 when π → 1, large when π → 0
     # end_modify
     
     off_ratio_max_clip_frac = torch.tensor(0.0)
     off_ratio_min_clip_frac = torch.tensor(0.0)
 
-    off_ratio_mean = verl_F.masked_mean(off_ratio, prefix_mask * eos_mask)
+    off_ratio_mean = verl_F.masked_mean(pi_theta_frozen, prefix_mask * eos_mask)
     if off_ratio_mean.isnan().any().item():
         off_ratio_mean = torch.tensor(0.0)
 
-    # Modified: off_pg_losses = -A * sg(π_θ)
-    off_pg_losses = -advantages * off_ratio  # off_ratio = sg(π_θ)
+    # L-DFT loss: off_pg_losses = -A * inf_weight * sg(π_θ) * log_prob
+    # Gradient flows through log_prob (NOT detached), inf_weight and pi_theta_frozen are detached
+    off_pg_losses = -advantages * inf_weight * pi_theta_frozen * log_prob
     off_pg_loss = verl_F.masked_mean(off_pg_losses, prefix_mask * eos_mask)
     if off_pg_loss.isnan().item() is True:
         off_pg_loss = torch.tensor(0.0)
     off_pg_clipfrac = torch.tensor(0.0)
+    
+    # start_modify: Apply enable_off_policy_mask
+    # If mask is False for a sample (at least one on-policy succeeded) -> zero out off-policy loss
+    # If mask is True (all on-policy failed) -> keep off-policy loss
+    if enable_off_policy_mask is not None:
+        # enable_off_policy_mask: [batch_size] -> unsqueeze to [batch_size, 1] for broadcasting
+        off_pg_losses = off_pg_losses * enable_off_policy_mask.unsqueeze(-1).float()
+    # end_modify
     
     prefix_mask = prefix_mask.float()
     pg_losses = off_pg_losses * prefix_mask + on_pg_losses * (1 - prefix_mask)

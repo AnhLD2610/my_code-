@@ -493,6 +493,39 @@ class MIXRayPPOTrainer(RayPPOTrainer):
                         metrics['batch/on_solved'] = (reward_tensor[on_policy_mask].sum(-1) == success_value).sum().item() / (on_policy_mask.sum().item() + 1e-6)
                         metrics['batch/off_solved'] = (reward_tensor[off_policy_mask].sum(-1) == success_value).sum().item() / (off_policy_mask.sum().item() + 1e-6)
                         
+                        # start_modify: Compute enable_off_policy_mask
+                        # For each prompt (uid): if ALL on-policy rollouts failed (reward=0), enable off-policy loss
+                        # Otherwise, disable off-policy loss (model can learn from on-policy successes)
+                        # Config: use_conditional_off_policy - True: only hard prompts, False: all prompts
+                        use_conditional_off_policy = self.config.actor_rollout_ref.actor.get('use_conditional_off_policy', False)
+                        
+                        if use_conditional_off_policy:
+                            # Conditional mode: compute mask based on on-policy success
+                            enable_off_policy_mask = torch.zeros(len(uids), dtype=torch.bool, device=reward_tensor.device)
+                            prompts_with_off_enabled = 0
+                            for uid in unique_uids:
+                                uid_mask = uids == uid
+                                uid_rewards = reward_tensor[uid_mask].sum(-1)  # [n_samples]
+                                # Get on-policy samples for this uid
+                                uid_on_policy_mask = on_policy_mask[uid_mask]
+                                on_policy_rewards = uid_rewards[uid_on_policy_mask]
+                                
+                                # If all on-policy rollouts failed (reward = fail_value) -> enable off-policy
+                                if len(on_policy_rewards) > 0 and (on_policy_rewards == fail_value).all():
+                                    enable_off_policy_mask[uid_mask] = True
+                                    prompts_with_off_enabled += 1
+                            
+                            metrics['batch/prompts_off_enabled'] = prompts_with_off_enabled
+                            metrics['batch/prompts_off_enabled_ratio'] = prompts_with_off_enabled / len(unique_uids)
+                        else:
+                            # Non-conditional mode: off-policy for all prompts
+                            enable_off_policy_mask = torch.ones(len(uids), dtype=torch.bool, device=reward_tensor.device)
+                            metrics['batch/prompts_off_enabled'] = len(unique_uids)
+                            metrics['batch/prompts_off_enabled_ratio'] = 1.0
+                        
+                        batch.batch['enable_off_policy_mask'] = enable_off_policy_mask
+                        # end_modify
+                        
                         # recompute old_log_probs
                         with _timer('old_log_prob', timing_raw):
                             old_log_prob = self.actor_rollout_wg.compute_log_prob(batch)

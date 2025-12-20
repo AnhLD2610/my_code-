@@ -1,0 +1,723 @@
+Using LocalLogger is deprecated. The constructor API will change
+Checkpoint tracker file does not exist: %s /root/my_code-/exp_scripts/checkpoints/luffy-math-test/LUFFY_TEST/latest_checkpointed_iteration.txt
+Training from scratch
+ERROR:2025-12-20 13:13:05,233:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:13:05,237:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:13:05,239:Error comparing zoo and 8
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:13:05,241:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:13:05,243:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:13:05,246:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:13:05,248:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:13:06,378:Error comparing (pi/3 < x) & (x < (4*pi)/3) and Union(Interval.open(pi/3, pi/2), Interval.open((4*pi)/3, (3*pi)/2))
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 573, in sympy_expr_eq
+    return sympy_compare_sets(gold, pred, float_rounding, numeric_precision)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 351, in sympy_compare_sets
+    if isinstance(a_set, Set) and isinstance(b_set, Set) and a_set.symmetric_difference(b_set).is_empty:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 259, in symmetric_difference
+    return SymmetricDifference(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2183, in __new__
+    return SymmetricDifference.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2189, in reduce
+    result = B._symmetric_difference(A)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 262, in _symmetric_difference
+    return Union(Complement(self, other), Complement(other, self))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1721, in __new__
+    return Complement.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1731, in reduce
+    if B == S.UniversalSet or A.is_subset(B):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1434, in is_subset
+    return fuzzy_and(s.is_subset(other) for s in self.args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/logic.py", line 142, in fuzzy_and
+    for ai in args:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1434, in <genexpr>
+    return fuzzy_and(s.is_subset(other) for s in self.args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 430, in is_subset
+    if self.intersect(other) == self:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 150, in intersect
+    return Intersection(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1507, in __new__
+    return simplify_intersection(args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2644, in simplify_intersection
+    new_set = intersection_sets(s, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/multipledispatch/dispatcher.py", line 243, in __call__
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/handlers/intersection.py", line 432, in _
+    if a.start < b.start:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/relational.py", line 516, in __bool__
+    raise TypeError("cannot determine truth value of Relational")
+TypeError: cannot determine truth value of Relational
+ERROR:2025-12-20 13:13:06,445:Error comparing (pi/3 < x) & (x < (4*pi)/3) and Union(Interval.open(pi/3, pi/2), Interval.open((4*pi)/3, (3*pi)/2))
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 573, in sympy_expr_eq
+    return sympy_compare_sets(gold, pred, float_rounding, numeric_precision)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 351, in sympy_compare_sets
+    if isinstance(a_set, Set) and isinstance(b_set, Set) and a_set.symmetric_difference(b_set).is_empty:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 259, in symmetric_difference
+    return SymmetricDifference(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2183, in __new__
+    return SymmetricDifference.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2189, in reduce
+    result = B._symmetric_difference(A)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 262, in _symmetric_difference
+    return Union(Complement(self, other), Complement(other, self))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1721, in __new__
+    return Complement.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1731, in reduce
+    if B == S.UniversalSet or A.is_subset(B):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1434, in is_subset
+    return fuzzy_and(s.is_subset(other) for s in self.args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/logic.py", line 142, in fuzzy_and
+    for ai in args:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1434, in <genexpr>
+    return fuzzy_and(s.is_subset(other) for s in self.args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 430, in is_subset
+    if self.intersect(other) == self:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 150, in intersect
+    return Intersection(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1507, in __new__
+    return simplify_intersection(args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2644, in simplify_intersection
+    new_set = intersection_sets(s, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/multipledispatch/dispatcher.py", line 243, in __call__
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/handlers/intersection.py", line 432, in _
+    if a.start < b.start:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/relational.py", line 516, in __bool__
+    raise TypeError("cannot determine truth value of Relational")
+TypeError: cannot determine truth value of Relational
+ERROR:2025-12-20 13:13:06,563:Error comparing (pi/3 < x) & (x < (4*pi)/3) and Union(Interval.open(pi/3, pi/2), Interval.open((4*pi)/3, (3*pi)/2))
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 573, in sympy_expr_eq
+    return sympy_compare_sets(gold, pred, float_rounding, numeric_precision)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 351, in sympy_compare_sets
+    if isinstance(a_set, Set) and isinstance(b_set, Set) and a_set.symmetric_difference(b_set).is_empty:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 259, in symmetric_difference
+    return SymmetricDifference(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2183, in __new__
+    return SymmetricDifference.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2189, in reduce
+    result = B._symmetric_difference(A)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 262, in _symmetric_difference
+    return Union(Complement(self, other), Complement(other, self))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1721, in __new__
+    return Complement.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1731, in reduce
+    if B == S.UniversalSet or A.is_subset(B):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1434, in is_subset
+    return fuzzy_and(s.is_subset(other) for s in self.args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/logic.py", line 142, in fuzzy_and
+    for ai in args:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1434, in <genexpr>
+    return fuzzy_and(s.is_subset(other) for s in self.args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 430, in is_subset
+    if self.intersect(other) == self:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 150, in intersect
+    return Intersection(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1507, in __new__
+    return simplify_intersection(args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2644, in simplify_intersection
+    new_set = intersection_sets(s, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/multipledispatch/dispatcher.py", line 243, in __call__
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/handlers/intersection.py", line 432, in _
+    if a.start < b.start:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/relational.py", line 516, in __bool__
+    raise TypeError("cannot determine truth value of Relational")
+TypeError: cannot determine truth value of Relational
+ERROR:2025-12-20 13:13:06,658:Error comparing (pi/3 < x) & (x < (4*pi)/3) and Union(Interval.open(pi/3, pi/2), Interval.open((4*pi)/3, (3*pi)/2))
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 573, in sympy_expr_eq
+    return sympy_compare_sets(gold, pred, float_rounding, numeric_precision)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 351, in sympy_compare_sets
+    if isinstance(a_set, Set) and isinstance(b_set, Set) and a_set.symmetric_difference(b_set).is_empty:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 259, in symmetric_difference
+    return SymmetricDifference(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2183, in __new__
+    return SymmetricDifference.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2189, in reduce
+    result = B._symmetric_difference(A)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 262, in _symmetric_difference
+    return Union(Complement(self, other), Complement(other, self))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1721, in __new__
+    return Complement.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1731, in reduce
+    if B == S.UniversalSet or A.is_subset(B):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1434, in is_subset
+    return fuzzy_and(s.is_subset(other) for s in self.args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/logic.py", line 142, in fuzzy_and
+    for ai in args:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1434, in <genexpr>
+    return fuzzy_and(s.is_subset(other) for s in self.args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 430, in is_subset
+    if self.intersect(other) == self:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 150, in intersect
+    return Intersection(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1507, in __new__
+    return simplify_intersection(args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2644, in simplify_intersection
+    new_set = intersection_sets(s, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/multipledispatch/dispatcher.py", line 243, in __call__
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/handlers/intersection.py", line 432, in _
+    if a.start < b.start:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/relational.py", line 516, in __bool__
+    raise TypeError("cannot determine truth value of Relational")
+TypeError: cannot determine truth value of Relational
+step:1 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:3.000 - batch/solved:0.355 - batch/failed:0.645 - batch/on_solved:0.263 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:203100.000 - global_seqlen/max:248272.000 - global_seqlen/minmax_diff:45172.000 - global_seqlen/balanced_min:231933.000 - global_seqlen/balanced_max:231933.000 - global_seqlen/mean:231933.000 - actor/off_pg_loss:0.054 - actor/on_pg_loss:0.107 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.497 - actor/on_policy_prob:0.831 - actor/off_ratio_mean:0.497 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.508 - actor/pg_loss:0.133 - actor/pg_clipfrac:0.000 - actor/ppo_kl:0.000 - actor/grad_norm:1.641 - mfu/actor:0.446 - actor/lr:0.000 - critic/score/mean:0.355 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.355 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.141 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.141 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1573.266 - response_length/max:8192.000 - response_length/min:28.000 - response_length/clip_ratio:0.005 - on_off_metrics/on_response_length_mean:1196.392 - on_off_metrics/off_response_length_mean:4211.383 - on_off_metrics/on_score:0.263 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:238.711 - prompt_length/max:546.000 - prompt_length/min:174.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:225.651 - timing_s/old_log_prob:21.305 - timing_s/adv:29.131 - timing_s/update_actor:83.149 - timing_s/step:338.198 - timing_per_token_ms/update_actor:0.045 - timing_per_token_ms/gen:0.140 - timing_per_token_ms/adv:0.016
+step:2 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:2.000 - batch/solved:0.358 - batch/failed:0.642 - batch/on_solved:0.267 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:206351.000 - global_seqlen/max:248419.000 - global_seqlen/minmax_diff:42068.000 - global_seqlen/balanced_min:232111.000 - global_seqlen/balanced_max:232111.000 - global_seqlen/mean:232111.000 - actor/off_pg_loss:0.033 - actor/on_pg_loss:0.140 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.414 - actor/on_policy_prob:0.842 - actor/off_ratio_mean:0.414 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.409 - actor/pg_loss:0.154 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:1.581 - mfu/actor:0.447 - actor/lr:0.000 - critic/score/mean:0.358 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.358 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.117 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.117 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1566.344 - response_length/max:8192.000 - response_length/min:160.000 - response_length/clip_ratio:0.009 - on_off_metrics/on_response_length_mean:1229.047 - on_off_metrics/off_response_length_mean:3927.422 - on_off_metrics/on_score:0.267 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:247.023 - prompt_length/max:448.000 - prompt_length/min:175.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:223.339 - timing_s/old_log_prob:20.830 - timing_s/adv:27.267 - timing_s/update_actor:82.880 - timing_s/step:333.821 - timing_per_token_ms/update_actor:0.045 - timing_per_token_ms/gen:0.139 - timing_per_token_ms/adv:0.015
+step:3 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:3.000 - batch/solved:0.414 - batch/failed:0.586 - batch/on_solved:0.330 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:190603.000 - global_seqlen/max:251668.000 - global_seqlen/minmax_diff:61065.000 - global_seqlen/balanced_min:219903.000 - global_seqlen/balanced_max:219904.000 - global_seqlen/mean:219903.500 - actor/off_pg_loss:0.037 - actor/on_pg_loss:0.102 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.407 - actor/on_policy_prob:0.833 - actor/off_ratio_mean:0.407 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.463 - actor/pg_loss:0.113 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:1.503 - mfu/actor:0.450 - actor/lr:0.000 - critic/score/mean:0.414 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.414 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.139 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.139 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1481.371 - response_length/max:8192.000 - response_length/min:37.000 - response_length/clip_ratio:0.005 - on_off_metrics/on_response_length_mean:1121.269 - on_off_metrics/off_response_length_mean:4002.086 - on_off_metrics/on_score:0.330 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:236.625 - prompt_length/max:369.000 - prompt_length/min:174.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:217.104 - timing_s/old_log_prob:20.950 - timing_s/adv:27.027 - timing_s/update_actor:77.951 - timing_s/step:322.353 - timing_per_token_ms/update_actor:0.044 - timing_per_token_ms/gen:0.143 - timing_per_token_ms/adv:0.015
+ERROR:2025-12-20 13:29:35,485:Error comparing (x <= 16) & (1/sqrt(2) <= x) and x > 0
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 570, in sympy_expr_eq
+    return sympy_compare_relational(gold, pred, float_rounding, numeric_precision)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 259, in sympy_compare_relational
+    return all(sympy_compare_relational(g, p, float_rounding, numeric_precision) for g, p in zip(gold._unsorted_args, pred._unsorted_args))
+AttributeError: 'StrictGreaterThan' object has no attribute '_unsorted_args'
+ERROR:2025-12-20 13:29:35,518:Error comparing (x <= 16) & (1/sqrt(2) <= x) and 0 >= 0
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 570, in sympy_expr_eq
+    return sympy_compare_relational(gold, pred, float_rounding, numeric_precision)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 259, in sympy_compare_relational
+    return all(sympy_compare_relational(g, p, float_rounding, numeric_precision) for g, p in zip(gold._unsorted_args, pred._unsorted_args))
+AttributeError: 'GreaterThan' object has no attribute '_unsorted_args'
+step:4 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:2.000 - batch/solved:0.333 - batch/failed:0.667 - batch/on_solved:0.238 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:199282.000 - global_seqlen/max:272559.000 - global_seqlen/minmax_diff:73277.000 - global_seqlen/balanced_min:227702.000 - global_seqlen/balanced_max:227703.000 - global_seqlen/mean:227702.500 - actor/off_pg_loss:0.048 - actor/on_pg_loss:0.175 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.511 - actor/on_policy_prob:0.856 - actor/off_ratio_mean:0.511 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.416 - actor/pg_loss:0.163 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:1.470 - mfu/actor:0.455 - actor/lr:0.000 - critic/score/mean:0.333 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.333 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.123 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.123 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1533.699 - response_length/max:8192.000 - response_length/min:168.000 - response_length/clip_ratio:0.005 - on_off_metrics/on_response_length_mean:1201.203 - on_off_metrics/off_response_length_mean:3861.172 - on_off_metrics/on_score:0.238 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:245.227 - prompt_length/max:488.000 - prompt_length/min:176.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:218.954 - timing_s/old_log_prob:24.187 - timing_s/adv:32.370 - timing_s/update_actor:79.669 - timing_s/step:331.343 - timing_per_token_ms/update_actor:0.044 - timing_per_token_ms/gen:0.139 - timing_per_token_ms/adv:0.018
+ERROR:2025-12-20 13:35:19,648:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:35:19,650:Error comparing zoo and 4
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:35:19,651:Error comparing zoo and 14
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:35:19,652:Error comparing zoo and 10
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:35:19,655:Error comparing zoo and 7/25
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:35:19,657:Error comparing zoo and 7/26
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 13:35:19,659:Error comparing zoo and 15
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+step:5 - batch/avg_prefix_ratio:0.125 - batch/solve_none:1.000 - batch/solve_none_format:0.000 - batch/solve_all:1.000 - batch/solved:0.354 - batch/failed:0.646 - batch/on_solved:0.262 - batch/off_solved:0.992 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:186039.000 - global_seqlen/max:259170.000 - global_seqlen/minmax_diff:73131.000 - global_seqlen/balanced_min:220934.000 - global_seqlen/balanced_max:220934.000 - global_seqlen/mean:220934.000 - actor/off_pg_loss:0.046 - actor/on_pg_loss:0.162 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.408 - actor/on_policy_prob:0.839 - actor/off_ratio_mean:0.408 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.484 - actor/pg_loss:0.161 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:1.457 - mfu/actor:0.460 - actor/lr:0.000 - critic/score/mean:0.354 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.354 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.147 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.147 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1484.305 - response_length/max:8192.000 - response_length/min:8.000 - response_length/clip_ratio:0.003 - on_off_metrics/on_response_length_mean:1111.985 - on_off_metrics/off_response_length_mean:4090.539 - on_off_metrics/on_score:0.262 - on_off_metrics/off_score:0.992 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:241.742 - prompt_length/max:514.000 - prompt_length/min:177.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:227.344 - timing_s/old_log_prob:22.125 - timing_s/adv:27.301 - timing_s/update_actor:76.456 - timing_s/step:331.383 - timing_per_token_ms/update_actor:0.043 - timing_per_token_ms/gen:0.150 - timing_per_token_ms/adv:0.015
+step:6 - batch/avg_prefix_ratio:0.125 - batch/solve_none:1.000 - batch/solve_none_format:0.000 - batch/solve_all:1.000 - batch/solved:0.351 - batch/failed:0.649 - batch/on_solved:0.259 - batch/off_solved:0.992 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:208732.000 - global_seqlen/max:245710.000 - global_seqlen/minmax_diff:36978.000 - global_seqlen/balanced_min:227604.000 - global_seqlen/balanced_max:227605.000 - global_seqlen/mean:227604.375 - actor/off_pg_loss:0.049 - actor/on_pg_loss:0.035 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.534 - actor/on_policy_prob:0.839 - actor/off_ratio_mean:0.534 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.459 - actor/pg_loss:0.047 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.001 - actor/grad_norm:1.307 - mfu/actor:0.467 - actor/lr:0.000 - critic/score/mean:0.351 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.351 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.136 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.136 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1534.425 - response_length/max:8192.000 - response_length/min:69.000 - response_length/clip_ratio:0.008 - on_off_metrics/on_response_length_mean:1174.029 - on_off_metrics/off_response_length_mean:4057.195 - on_off_metrics/on_score:0.259 - on_off_metrics/off_score:0.992 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:243.734 - prompt_length/max:528.000 - prompt_length/min:177.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:221.419 - timing_s/old_log_prob:20.876 - timing_s/adv:28.639 - timing_s/update_actor:77.861 - timing_s/step:328.225 - timing_per_token_ms/update_actor:0.043 - timing_per_token_ms/gen:0.141 - timing_per_token_ms/adv:0.016
+ERROR:2025-12-20 13:46:16,206:Error comparing 2009/2008 and Sum(1/binomial(n, 2009), (n, 2009, oo))
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 582, in sympy_expr_eq
+    if sympy_numeric_eq(gold, pred, float_rounding, numeric_precision):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 139, in sympy_numeric_eq
+    return safe_sympy_doit(a) == safe_sympy_doit(b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 80, in safe_sympy_doit
+    return a.doit()
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/concrete/summations.py", line 226, in doit
+    did = self.xreplace(reps).doit(**hints)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/concrete/summations.py", line 252, in doit
+    newf = eval_sum(f, (i, a, b))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/concrete/summations.py", line 1048, in eval_sum
+    value = eval_sum_symbolic(f.expand(), (i, a, b))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/concrete/summations.py", line 1252, in eval_sum_symbolic
+    h = eval_sum_hyper(f_orig, (i, a, b))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/concrete/summations.py", line 1322, in eval_sum_hyper
+    if f.is_hypergeometric(i) is False:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/basic.py", line 794, in is_hypergeometric
+    return hypersimp(self, k) is not None
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/simplify/simplify.py", line 318, in hypersimp
+    g = expand_func(g)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/function.py", line 2931, in expand_func
+    return sympify(expr).expand(deep=deep, func=True, basic=False,
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/cache.py", line 72, in wrapper
+    retval = cfunc(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/expr.py", line 3673, in expand
+    expr, hit = Expr._expand_hint(expr, hint, deep=deep, **hints)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/expr.py", line 3604, in _expand_hint
+    arg, arghit = Expr._expand_hint(arg, hint, **hints)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/expr.py", line 3604, in _expand_hint
+    arg, arghit = Expr._expand_hint(arg, hint, **hints)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/expr.py", line 3612, in _expand_hint
+    newexpr = getattr(expr, hint)(**hints)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/functions/special/gamma_functions.py", line 169, in _eval_expand_func
+    return self.func(tail)*RisingFactorial(tail, coeff)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/cache.py", line 72, in wrapper
+    retval = cfunc(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/function.py", line 466, in __new__
+    result = super().__new__(cls, *args, **options)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/cache.py", line 72, in wrapper
+    retval = cfunc(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/function.py", line 307, in __new__
+    evaluated = cls.eval(*args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/functions/combinatorial/factorials.py", line 616, in eval
+    return 1/reduce(lambda r, i:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/functions/combinatorial/factorials.py", line 617, in <lambda>
+    r*(x - i),
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/decorators.py", line 236, in _func
+    return func(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/decorators.py", line 106, in binary_op_wrapper
+    return func(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/expr.py", line 219, in __mul__
+    return Mul(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/cache.py", line 72, in wrapper
+    retval = cfunc(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/operations.py", line 98, in __new__
+    c_part, nc_part, order_symbols = cls.flatten(args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/mul.py", line 480, in flatten
+    c_powers = _gather(c_powers)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/mul.py", line 469, in _gather
+    common_b.setdefault(b, {}).setdefault(
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/basic.py", line 256, in __hash__
+    def __hash__(self) -> int:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 43, in handler
+    raise TimeoutError("Operation timed out!")
+TimeoutError: Operation timed out!
+step:7 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:3.000 - batch/solved:0.390 - batch/failed:0.610 - batch/on_solved:0.302 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:173727.000 - global_seqlen/max:234999.000 - global_seqlen/minmax_diff:61272.000 - global_seqlen/balanced_min:214018.000 - global_seqlen/balanced_max:214019.000 - global_seqlen/mean:214018.250 - actor/off_pg_loss:0.045 - actor/on_pg_loss:0.098 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.407 - actor/on_policy_prob:0.826 - actor/off_ratio_mean:0.407 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.470 - actor/pg_loss:0.117 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:1.145 - mfu/actor:0.446 - actor/lr:0.000 - critic/score/mean:0.390 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.390 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.135 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.135 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1432.322 - response_length/max:8192.000 - response_length/min:10.000 - response_length/clip_ratio:0.008 - on_off_metrics/on_response_length_mean:1082.456 - on_off_metrics/off_response_length_mean:3881.383 - on_off_metrics/on_score:0.302 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:239.695 - prompt_length/max:399.000 - prompt_length/min:179.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:219.853 - timing_s/old_log_prob:20.197 - timing_s/adv:31.287 - timing_s/update_actor:76.232 - timing_s/step:327.641 - timing_per_token_ms/update_actor:0.045 - timing_per_token_ms/gen:0.150 - timing_per_token_ms/adv:0.018
+step:8 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:0.000 - batch/solved:0.360 - batch/failed:0.640 - batch/on_solved:0.269 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:172462.000 - global_seqlen/max:292195.000 - global_seqlen/minmax_diff:119733.000 - global_seqlen/balanced_min:220242.000 - global_seqlen/balanced_max:220243.000 - global_seqlen/mean:220242.750 - actor/off_pg_loss:0.049 - actor/on_pg_loss:0.100 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.500 - actor/on_policy_prob:0.831 - actor/off_ratio_mean:0.500 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.442 - actor/pg_loss:0.140 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:1.055 - mfu/actor:0.460 - actor/lr:0.000 - critic/score/mean:0.360 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.360 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.136 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.136 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1484.686 - response_length/max:8192.000 - response_length/min:26.000 - response_length/clip_ratio:0.012 - on_off_metrics/on_response_length_mean:1145.434 - on_off_metrics/off_response_length_mean:3859.445 - on_off_metrics/on_score:0.269 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:235.961 - prompt_length/max:480.000 - prompt_length/min:174.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:220.570 - timing_s/old_log_prob:24.100 - timing_s/adv:32.645 - timing_s/update_actor:76.811 - timing_s/step:330.302 - timing_per_token_ms/update_actor:0.044 - timing_per_token_ms/gen:0.145 - timing_per_token_ms/adv:0.019
+step:9 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:1.000 - batch/solved:0.311 - batch/failed:0.689 - batch/on_solved:0.212 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:219146.000 - global_seqlen/max:252645.000 - global_seqlen/minmax_diff:33499.000 - global_seqlen/balanced_min:235209.000 - global_seqlen/balanced_max:235210.000 - global_seqlen/mean:235209.625 - actor/off_pg_loss:0.046 - actor/on_pg_loss:0.117 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.452 - actor/on_policy_prob:0.840 - actor/off_ratio_mean:0.452 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.437 - actor/pg_loss:0.112 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:1.190 - mfu/actor:0.451 - actor/lr:0.000 - critic/score/mean:0.311 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.311 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.144 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.144 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1595.372 - response_length/max:8192.000 - response_length/min:87.000 - response_length/clip_ratio:0.004 - on_off_metrics/on_response_length_mean:1217.145 - on_off_metrics/off_response_length_mean:4242.961 - on_off_metrics/on_score:0.212 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:242.203 - prompt_length/max:520.000 - prompt_length/min:176.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:226.314 - timing_s/old_log_prob:22.333 - timing_s/adv:29.641 - timing_s/update_actor:83.300 - timing_s/step:339.546 - timing_per_token_ms/update_actor:0.044 - timing_per_token_ms/gen:0.139 - timing_per_token_ms/adv:0.016
+step:10 - batch/avg_prefix_ratio:0.125 - batch/solve_none:1.000 - batch/solve_none_format:0.000 - batch/solve_all:2.000 - batch/solved:0.337 - batch/failed:0.663 - batch/on_solved:0.243 - batch/off_solved:0.992 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:193302.000 - global_seqlen/max:257901.000 - global_seqlen/minmax_diff:64599.000 - global_seqlen/balanced_min:220123.000 - global_seqlen/balanced_max:220124.000 - global_seqlen/mean:220123.125 - actor/off_pg_loss:0.038 - actor/on_pg_loss:0.159 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.517 - actor/on_policy_prob:0.817 - actor/off_ratio_mean:0.517 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.435 - actor/pg_loss:0.146 - actor/pg_clipfrac:0.000 - actor/ppo_kl:0.000 - actor/grad_norm:0.995 - mfu/actor:0.459 - actor/lr:0.000 - critic/score/mean:0.337 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.337 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.148 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.148 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1488.915 - response_length/max:8192.000 - response_length/min:148.000 - response_length/clip_ratio:0.005 - on_off_metrics/on_response_length_mean:1135.858 - on_off_metrics/off_response_length_mean:3960.312 - on_off_metrics/on_score:0.243 - on_off_metrics/off_score:0.992 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:230.797 - prompt_length/max:348.000 - prompt_length/min:169.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:215.220 - timing_s/old_log_prob:22.920 - timing_s/adv:30.942 - timing_s/update_actor:78.771 - timing_s/step:325.210 - timing_per_token_ms/update_actor:0.045 - timing_per_token_ms/gen:0.141 - timing_per_token_ms/adv:0.018
+step:11 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:1.000 - batch/solved:0.356 - batch/failed:0.644 - batch/on_solved:0.265 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:198256.000 - global_seqlen/max:290432.000 - global_seqlen/minmax_diff:92176.000 - global_seqlen/balanced_min:233287.000 - global_seqlen/balanced_max:233288.000 - global_seqlen/mean:233287.250 - actor/off_pg_loss:0.033 - actor/on_pg_loss:0.094 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.349 - actor/on_policy_prob:0.836 - actor/off_ratio_mean:0.349 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.400 - actor/pg_loss:0.107 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.858 - mfu/actor:0.430 - actor/lr:0.000 - critic/score/mean:0.356 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.356 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.140 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.140 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1571.135 - response_length/max:8192.000 - response_length/min:67.000 - response_length/clip_ratio:0.011 - on_off_metrics/on_response_length_mean:1198.184 - on_off_metrics/off_response_length_mean:4181.789 - on_off_metrics/on_score:0.265 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:251.422 - prompt_length/max:604.000 - prompt_length/min:182.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:222.731 - timing_s/old_log_prob:24.140 - timing_s/adv:30.227 - timing_s/update_actor:86.859 - timing_s/step:340.093 - timing_per_token_ms/update_actor:0.047 - timing_per_token_ms/gen:0.138 - timing_per_token_ms/adv:0.016
+step:12 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:1.000 - batch/solved:0.333 - batch/failed:0.667 - batch/on_solved:0.238 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:216255.000 - global_seqlen/max:285549.000 - global_seqlen/minmax_diff:69294.000 - global_seqlen/balanced_min:238638.000 - global_seqlen/balanced_max:238639.000 - global_seqlen/mean:238638.750 - actor/off_pg_loss:0.037 - actor/on_pg_loss:0.118 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.415 - actor/on_policy_prob:0.857 - actor/off_ratio_mean:0.415 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.355 - actor/pg_loss:0.138 - actor/pg_clipfrac:0.000 - actor/ppo_kl:0.000 - actor/grad_norm:0.864 - mfu/actor:0.472 - actor/lr:0.000 - critic/score/mean:0.333 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.333 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.122 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.122 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1614.639 - response_length/max:8192.000 - response_length/min:10.000 - response_length/clip_ratio:0.013 - on_off_metrics/on_response_length_mean:1268.510 - on_off_metrics/off_response_length_mean:4037.539 - on_off_metrics/on_score:0.238 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:249.727 - prompt_length/max:531.000 - prompt_length/min:178.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:223.296 - timing_s/old_log_prob:24.277 - timing_s/adv:33.717 - timing_s/update_actor:81.023 - timing_s/step:338.310 - timing_per_token_ms/update_actor:0.042 - timing_per_token_ms/gen:0.135 - timing_per_token_ms/adv:0.018
+step:13 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:2.000 - batch/solved:0.365 - batch/failed:0.635 - batch/on_solved:0.275 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:213431.000 - global_seqlen/max:301250.000 - global_seqlen/minmax_diff:87819.000 - global_seqlen/balanced_min:246398.000 - global_seqlen/balanced_max:246399.000 - global_seqlen/mean:246398.750 - actor/off_pg_loss:0.043 - actor/on_pg_loss:0.088 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.451 - actor/on_policy_prob:0.876 - actor/off_ratio_mean:0.451 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.312 - actor/pg_loss:0.122 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.771 - mfu/actor:0.486 - actor/lr:0.000 - critic/score/mean:0.365 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.365 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.102 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.102 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1681.131 - response_length/max:8192.000 - response_length/min:141.000 - response_length/clip_ratio:0.014 - on_off_metrics/on_response_length_mean:1349.287 - on_off_metrics/off_response_length_mean:4004.039 - on_off_metrics/on_score:0.275 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:243.859 - prompt_length/max:416.000 - prompt_length/min:173.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:232.083 - timing_s/old_log_prob:25.697 - timing_s/adv:35.213 - timing_s/update_actor:81.313 - timing_s/step:348.931 - timing_per_token_ms/update_actor:0.041 - timing_per_token_ms/gen:0.135 - timing_per_token_ms/adv:0.018
+step:14 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:3.000 - batch/solved:0.361 - batch/failed:0.639 - batch/on_solved:0.270 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:205203.000 - global_seqlen/max:294379.000 - global_seqlen/minmax_diff:89176.000 - global_seqlen/balanced_min:262825.000 - global_seqlen/balanced_max:262826.000 - global_seqlen/mean:262825.250 - actor/off_pg_loss:0.032 - actor/on_pg_loss:0.100 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.360 - actor/on_policy_prob:0.872 - actor/off_ratio_mean:0.360 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.319 - actor/pg_loss:0.114 - actor/pg_clipfrac:0.000 - actor/ppo_kl:0.000 - actor/grad_norm:0.752 - mfu/actor:0.467 - actor/lr:0.000 - critic/score/mean:0.361 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.361 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.112 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.112 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1808.697 - response_length/max:8192.000 - response_length/min:121.000 - response_length/clip_ratio:0.018 - on_off_metrics/on_response_length_mean:1474.777 - on_off_metrics/off_response_length_mean:4146.141 - on_off_metrics/on_score:0.270 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:244.625 - prompt_length/max:662.000 - prompt_length/min:172.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:232.045 - timing_s/old_log_prob:25.348 - timing_s/adv:32.429 - timing_s/update_actor:90.684 - timing_s/step:355.429 - timing_per_token_ms/update_actor:0.043 - timing_per_token_ms/gen:0.125 - timing_per_token_ms/adv:0.015
+ERROR:2025-12-20 14:31:50,864:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 14:31:50,865:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 14:31:50,868:Error comparing zoo and 16/5
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 14:31:50,868:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 14:31:50,871:Error comparing zoo and 9/20
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 14:31:50,872:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+ERROR:2025-12-20 14:31:50,873:Error comparing zoo and zoo
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 565, in sympy_expr_eq
+    if sympy_str_eq(gold, pred):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 311, in sympy_str_eq
+    raise ValueError("Can't evaluate nan or zoo")
+ValueError: Can't evaluate nan or zoo
+step:15 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:3.000 - batch/solved:0.389 - batch/failed:0.611 - batch/on_solved:0.301 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:223683.000 - global_seqlen/max:304890.000 - global_seqlen/minmax_diff:81207.000 - global_seqlen/balanced_min:254114.000 - global_seqlen/balanced_max:254115.000 - global_seqlen/mean:254114.875 - actor/off_pg_loss:0.028 - actor/on_pg_loss:0.176 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.421 - actor/on_policy_prob:0.908 - actor/off_ratio_mean:0.421 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.236 - actor/pg_loss:0.179 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.728 - mfu/actor:0.433 - actor/lr:0.000 - critic/score/mean:0.389 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.389 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.068 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.068 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1745.522 - response_length/max:8192.000 - response_length/min:119.000 - response_length/clip_ratio:0.019 - on_off_metrics/on_response_length_mean:1459.837 - on_off_metrics/off_response_length_mean:3745.320 - on_off_metrics/on_score:0.301 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:239.750 - prompt_length/max:496.000 - prompt_length/min:180.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:240.481 - timing_s/old_log_prob:26.724 - timing_s/adv:33.123 - timing_s/update_actor:94.137 - timing_s/step:368.017 - timing_per_token_ms/update_actor:0.046 - timing_per_token_ms/gen:0.135 - timing_per_token_ms/adv:0.016
+step:16 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:6.000 - batch/solved:0.400 - batch/failed:0.600 - batch/on_solved:0.315 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:236368.000 - global_seqlen/max:308660.000 - global_seqlen/minmax_diff:72292.000 - global_seqlen/balanced_min:268297.000 - global_seqlen/balanced_max:268298.000 - global_seqlen/mean:268297.625 - actor/off_pg_loss:0.033 - actor/on_pg_loss:0.134 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.439 - actor/on_policy_prob:0.894 - actor/off_ratio_mean:0.439 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.263 - actor/pg_loss:0.140 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.701 - mfu/actor:0.470 - actor/lr:0.000 - critic/score/mean:0.400 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.400 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.087 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.087 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1854.044 - response_length/max:8192.000 - response_length/min:160.000 - response_length/clip_ratio:0.017 - on_off_metrics/on_response_length_mean:1523.661 - on_off_metrics/off_response_length_mean:4166.727 - on_off_metrics/on_score:0.315 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:242.031 - prompt_length/max:517.000 - prompt_length/min:176.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:235.240 - timing_s/old_log_prob:25.707 - timing_s/adv:33.117 - timing_s/update_actor:92.166 - timing_s/step:360.794 - timing_per_token_ms/update_actor:0.043 - timing_per_token_ms/gen:0.124 - timing_per_token_ms/adv:0.015
+step:17 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:3.000 - batch/solved:0.404 - batch/failed:0.596 - batch/on_solved:0.319 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:217002.000 - global_seqlen/max:305839.000 - global_seqlen/minmax_diff:88837.000 - global_seqlen/balanced_min:271100.000 - global_seqlen/balanced_max:271101.000 - global_seqlen/mean:271100.750 - actor/off_pg_loss:0.038 - actor/on_pg_loss:0.089 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.459 - actor/on_policy_prob:0.899 - actor/off_ratio_mean:0.459 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.263 - actor/pg_loss:0.096 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.670 - mfu/actor:0.438 - actor/lr:0.000 - critic/score/mean:0.404 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.404 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.056 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.056 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1872.951 - response_length/max:8192.000 - response_length/min:195.000 - response_length/clip_ratio:0.021 - on_off_metrics/on_response_length_mean:1585.064 - on_off_metrics/off_response_length_mean:3888.164 - on_off_metrics/on_score:0.319 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:245.023 - prompt_length/max:568.000 - prompt_length/min:173.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:235.403 - timing_s/old_log_prob:25.640 - timing_s/adv:31.186 - timing_s/update_actor:99.706 - timing_s/step:366.569 - timing_per_token_ms/update_actor:0.046 - timing_per_token_ms/gen:0.123 - timing_per_token_ms/adv:0.014
+ERROR:2025-12-20 14:49:58,518:Error comparing (d_1 < 1) & (d_2 < d_1) and d_2 < d_1
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 570, in sympy_expr_eq
+    return sympy_compare_relational(gold, pred, float_rounding, numeric_precision)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 259, in sympy_compare_relational
+    return all(sympy_compare_relational(g, p, float_rounding, numeric_precision) for g, p in zip(gold._unsorted_args, pred._unsorted_args))
+AttributeError: 'StrictLessThan' object has no attribute '_unsorted_args'
+ERROR:2025-12-20 14:49:58,564:Error comparing (d_1 < 1) & (d_2 < d_1) and d_1 > d_2
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 570, in sympy_expr_eq
+    return sympy_compare_relational(gold, pred, float_rounding, numeric_precision)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 259, in sympy_compare_relational
+    return all(sympy_compare_relational(g, p, float_rounding, numeric_precision) for g, p in zip(gold._unsorted_args, pred._unsorted_args))
+AttributeError: 'StrictGreaterThan' object has no attribute '_unsorted_args'
+step:18 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:6.000 - batch/solved:0.484 - batch/failed:0.516 - batch/on_solved:0.411 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:238537.000 - global_seqlen/max:285786.000 - global_seqlen/minmax_diff:47249.000 - global_seqlen/balanced_min:261282.000 - global_seqlen/balanced_max:261283.000 - global_seqlen/mean:261282.875 - actor/off_pg_loss:0.030 - actor/on_pg_loss:0.106 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.476 - actor/on_policy_prob:0.894 - actor/off_ratio_mean:0.476 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.279 - actor/pg_loss:0.120 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.651 - mfu/actor:0.443 - actor/lr:0.000 - critic/score/mean:0.484 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.484 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.066 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.066 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1801.913 - response_length/max:8192.000 - response_length/min:152.000 - response_length/clip_ratio:0.020 - on_off_metrics/on_response_length_mean:1474.459 - on_off_metrics/off_response_length_mean:4094.094 - on_off_metrics/on_score:0.411 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:239.359 - prompt_length/max:367.000 - prompt_length/min:170.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:232.797 - timing_s/old_log_prob:25.016 - timing_s/adv:31.940 - timing_s/update_actor:95.030 - timing_s/step:360.037 - timing_per_token_ms/update_actor:0.045 - timing_per_token_ms/gen:0.126 - timing_per_token_ms/adv:0.015
+step:19 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:11.000 - batch/solved:0.516 - batch/failed:0.484 - batch/on_solved:0.446 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:220300.000 - global_seqlen/max:323074.000 - global_seqlen/minmax_diff:102774.000 - global_seqlen/balanced_min:260631.000 - global_seqlen/balanced_max:260631.000 - global_seqlen/mean:260631.000 - actor/off_pg_loss:0.018 - actor/on_pg_loss:0.139 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.319 - actor/on_policy_prob:0.908 - actor/off_ratio_mean:0.319 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.220 - actor/pg_loss:0.153 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.570 - mfu/actor:0.458 - actor/lr:0.000 - critic/score/mean:0.516 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.516 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.034 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.034 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1789.312 - response_length/max:8192.000 - response_length/min:161.000 - response_length/clip_ratio:0.021 - on_off_metrics/on_response_length_mean:1506.258 - on_off_metrics/off_response_length_mean:3770.695 - on_off_metrics/on_score:0.446 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:246.867 - prompt_length/max:587.000 - prompt_length/min:176.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:237.153 - timing_s/old_log_prob:26.735 - timing_s/adv:32.996 - timing_s/update_actor:93.111 - timing_s/step:363.535 - timing_per_token_ms/update_actor:0.045 - timing_per_token_ms/gen:0.129 - timing_per_token_ms/adv:0.016
+step:20 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:7.000 - batch/solved:0.470 - batch/failed:0.530 - batch/on_solved:0.394 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:235653.000 - global_seqlen/max:320771.000 - global_seqlen/minmax_diff:85118.000 - global_seqlen/balanced_min:272994.000 - global_seqlen/balanced_max:272995.000 - global_seqlen/mean:272994.500 - actor/off_pg_loss:0.018 - actor/on_pg_loss:0.124 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.361 - actor/on_policy_prob:0.908 - actor/off_ratio_mean:0.361 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.229 - actor/pg_loss:0.121 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.549 - mfu/actor:0.453 - actor/lr:0.000 - critic/score/mean:0.470 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.470 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.037 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.037 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1894.270 - response_length/max:8192.000 - response_length/min:215.000 - response_length/clip_ratio:0.029 - on_off_metrics/on_response_length_mean:1608.516 - on_off_metrics/off_response_length_mean:3894.547 - on_off_metrics/on_score:0.394 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:238.500 - prompt_length/max:501.000 - prompt_length/min:173.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:242.037 - timing_s/old_log_prob:27.166 - timing_s/adv:32.581 - timing_s/update_actor:97.717 - timing_s/step:372.613 - timing_per_token_ms/update_actor:0.045 - timing_per_token_ms/gen:0.125 - timing_per_token_ms/adv:0.015
+step:21 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:8.000 - batch/solved:0.448 - batch/failed:0.552 - batch/on_solved:0.369 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:250126.000 - global_seqlen/max:329612.000 - global_seqlen/minmax_diff:79486.000 - global_seqlen/balanced_min:283043.000 - global_seqlen/balanced_max:283044.000 - global_seqlen/mean:283043.125 - actor/off_pg_loss:0.028 - actor/on_pg_loss:0.130 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.374 - actor/on_policy_prob:0.915 - actor/off_ratio_mean:0.374 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.215 - actor/pg_loss:0.149 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.594 - mfu/actor:0.468 - actor/lr:0.000 - critic/score/mean:0.448 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.448 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.041 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.041 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:1976.212 - response_length/max:8192.000 - response_length/min:185.000 - response_length/clip_ratio:0.019 - on_off_metrics/on_response_length_mean:1677.235 - on_off_metrics/off_response_length_mean:4069.047 - on_off_metrics/on_score:0.369 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:235.062 - prompt_length/max:515.000 - prompt_length/min:178.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:248.174 - timing_s/old_log_prob:27.789 - timing_s/adv:34.270 - timing_s/update_actor:97.645 - timing_s/step:380.359 - timing_per_token_ms/update_actor:0.043 - timing_per_token_ms/gen:0.123 - timing_per_token_ms/adv:0.015
+ERROR:2025-12-20 15:15:37,748:Error comparing (pi/2 <= alpha) & (alpha < (2*pi)/3) and Union(Interval.Lopen(0, pi/6), Interval.Ropen(pi/2, (2*pi)/3))
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 573, in sympy_expr_eq
+    return sympy_compare_sets(gold, pred, float_rounding, numeric_precision)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 351, in sympy_compare_sets
+    if isinstance(a_set, Set) and isinstance(b_set, Set) and a_set.symmetric_difference(b_set).is_empty:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 259, in symmetric_difference
+    return SymmetricDifference(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2183, in __new__
+    return SymmetricDifference.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2189, in reduce
+    result = B._symmetric_difference(A)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 262, in _symmetric_difference
+    return Union(Complement(self, other), Complement(other, self))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1721, in __new__
+    return Complement.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1737, in reduce
+    result = B._complement(A)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1207, in _complement
+    return Set._complement(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 222, in _complement
+    return Union(*(o - self for o in other.args))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 222, in <genexpr>
+    return Union(*(o - self for o in other.args))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/decorators.py", line 236, in _func
+    return func(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 806, in __sub__
+    return Complement(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1721, in __new__
+    return Complement.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1731, in reduce
+    if B == S.UniversalSet or A.is_subset(B):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 430, in is_subset
+    if self.intersect(other) == self:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 150, in intersect
+    return Intersection(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1507, in __new__
+    return simplify_intersection(args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2644, in simplify_intersection
+    new_set = intersection_sets(s, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/multipledispatch/dispatcher.py", line 243, in __call__
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/handlers/intersection.py", line 432, in _
+    if a.start < b.start:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/relational.py", line 516, in __bool__
+    raise TypeError("cannot determine truth value of Relational")
+TypeError: cannot determine truth value of Relational
+step:22 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:8.000 - batch/solved:0.477 - batch/failed:0.523 - batch/on_solved:0.402 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:291848.000 - global_seqlen/max:366121.000 - global_seqlen/minmax_diff:74273.000 - global_seqlen/balanced_min:324169.000 - global_seqlen/balanced_max:324170.000 - global_seqlen/mean:324169.375 - actor/off_pg_loss:0.019 - actor/on_pg_loss:0.139 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.325 - actor/on_policy_prob:0.921 - actor/off_ratio_mean:0.325 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.206 - actor/pg_loss:0.145 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.589 - mfu/actor:0.460 - actor/lr:0.000 - critic/score/mean:0.477 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.477 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:-0.010 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:-0.010 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:2289.253 - response_length/max:8192.000 - response_length/min:243.000 - response_length/clip_ratio:0.035 - on_off_metrics/on_response_length_mean:2034.299 - on_off_metrics/off_response_length_mean:4073.930 - on_off_metrics/on_score:0.402 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:243.320 - prompt_length/max:407.000 - prompt_length/min:182.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:289.289 - timing_s/old_log_prob:30.413 - timing_s/adv:37.198 - timing_s/update_actor:115.349 - timing_s/step:442.108 - timing_per_token_ms/update_actor:0.044 - timing_per_token_ms/gen:0.123 - timing_per_token_ms/adv:0.014
+step:23 - batch/avg_prefix_ratio:0.125 - batch/solve_none:1.000 - batch/solve_none_format:0.000 - batch/solve_all:6.000 - batch/solved:0.479 - batch/failed:0.521 - batch/on_solved:0.405 - batch/off_solved:0.992 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:288269.000 - global_seqlen/max:412546.000 - global_seqlen/minmax_diff:124277.000 - global_seqlen/balanced_min:335989.000 - global_seqlen/balanced_max:335990.000 - global_seqlen/mean:335989.750 - actor/off_pg_loss:0.014 - actor/on_pg_loss:0.209 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.250 - actor/on_policy_prob:0.922 - actor/off_ratio_mean:0.250 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.193 - actor/pg_loss:0.242 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.596 - mfu/actor:0.480 - actor/lr:0.000 - critic/score/mean:0.479 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.479 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:-0.029 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:-0.029 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:2382.326 - response_length/max:8192.000 - response_length/min:265.000 - response_length/clip_ratio:0.043 - on_off_metrics/on_response_length_mean:2147.339 - on_off_metrics/off_response_length_mean:4027.234 - on_off_metrics/on_score:0.405 - on_off_metrics/off_score:0.992 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:242.594 - prompt_length/max:546.000 - prompt_length/min:177.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:286.777 - timing_s/old_log_prob:34.360 - timing_s/adv:42.954 - timing_s/update_actor:115.022 - timing_s/step:445.026 - timing_per_token_ms/update_actor:0.043 - timing_per_token_ms/gen:0.118 - timing_per_token_ms/adv:0.016
+step:24 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:10.000 - batch/solved:0.474 - batch/failed:0.526 - batch/on_solved:0.400 - batch/off_solved:0.992 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:267108.000 - global_seqlen/max:402573.000 - global_seqlen/minmax_diff:135465.000 - global_seqlen/balanced_min:351215.000 - global_seqlen/balanced_max:351216.000 - global_seqlen/mean:351215.250 - actor/off_pg_loss:0.017 - actor/on_pg_loss:0.234 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.309 - actor/on_policy_prob:0.929 - actor/off_ratio_mean:0.309 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.174 - actor/pg_loss:0.223 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.655 - mfu/actor:0.467 - actor/lr:0.000 - critic/score/mean:0.474 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.474 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:-0.030 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:-0.030 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:2502.822 - response_length/max:8192.000 - response_length/min:11.000 - response_length/clip_ratio:0.066 - on_off_metrics/on_response_length_mean:2284.938 - on_off_metrics/off_response_length_mean:4028.016 - on_off_metrics/on_score:0.400 - on_off_metrics/off_score:0.992 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:241.047 - prompt_length/max:448.000 - prompt_length/min:177.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:299.858 - timing_s/old_log_prob:33.303 - timing_s/adv:39.560 - timing_s/update_actor:124.319 - timing_s/step:464.023 - timing_per_token_ms/update_actor:0.044 - timing_per_token_ms/gen:0.117 - timing_per_token_ms/adv:0.014
+step:25 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:13.000 - batch/solved:0.531 - batch/failed:0.469 - batch/on_solved:0.464 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:281973.000 - global_seqlen/max:370222.000 - global_seqlen/minmax_diff:88249.000 - global_seqlen/balanced_min:313540.000 - global_seqlen/balanced_max:313541.000 - global_seqlen/mean:313540.625 - actor/off_pg_loss:0.014 - actor/on_pg_loss:0.130 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.259 - actor/on_policy_prob:0.918 - actor/off_ratio_mean:0.259 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.199 - actor/pg_loss:0.142 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.587 - mfu/actor:0.471 - actor/lr:0.000 - critic/score/mean:0.531 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.531 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:-0.001 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:-0.001 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:2204.333 - response_length/max:8192.000 - response_length/min:230.000 - response_length/clip_ratio:0.040 - on_off_metrics/on_response_length_mean:1957.047 - on_off_metrics/off_response_length_mean:3935.336 - on_off_metrics/on_score:0.464 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:245.203 - prompt_length/max:790.000 - prompt_length/min:179.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:262.235 - timing_s/old_log_prob:30.460 - timing_s/adv:39.867 - timing_s/update_actor:108.646 - timing_s/step:411.014 - timing_per_token_ms/update_actor:0.043 - timing_per_token_ms/gen:0.116 - timing_per_token_ms/adv:0.016
+ERROR:2025-12-20 15:44:42,126:Error comparing Interval.open(pi/4, (5*pi)/4) and Union(Interval.Ropen(pi/4, pi/2), Interval.Ropen(pi/4 + pi, pi/2 + pi))
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 700, in compare_single_extraction_wrapper
+    return compare_single_extraction(g, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/utils.py", line 50, in wrapper
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 682, in compare_single_extraction
+    return sympy_expr_eq(gold, target, float_rounding, numeric_precision, strict)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 573, in sympy_expr_eq
+    return sympy_compare_sets(gold, pred, float_rounding, numeric_precision)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/math_verify/grader.py", line 351, in sympy_compare_sets
+    if isinstance(a_set, Set) and isinstance(b_set, Set) and a_set.symmetric_difference(b_set).is_empty:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 259, in symmetric_difference
+    return SymmetricDifference(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2183, in __new__
+    return SymmetricDifference.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2189, in reduce
+    result = B._symmetric_difference(A)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 262, in _symmetric_difference
+    return Union(Complement(self, other), Complement(other, self))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1721, in __new__
+    return Complement.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1737, in reduce
+    result = B._complement(A)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1207, in _complement
+    return Set._complement(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 222, in _complement
+    return Union(*(o - self for o in other.args))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 222, in <genexpr>
+    return Union(*(o - self for o in other.args))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/decorators.py", line 236, in _func
+    return func(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 806, in __sub__
+    return Complement(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1721, in __new__
+    return Complement.reduce(a, b)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1737, in reduce
+    result = B._complement(A)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1207, in _complement
+    return Set._complement(self, other)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 219, in _complement
+    return Intersection(other, self.complement(S.Reals))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1507, in __new__
+    return simplify_intersection(args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2621, in simplify_intersection
+    return Union(*(Intersection(arg, other) for arg in s.args))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2621, in <genexpr>
+    return Union(*(Intersection(arg, other) for arg in s.args))
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 1507, in __new__
+    return simplify_intersection(args)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/sets.py", line 2644, in simplify_intersection
+    new_set = intersection_sets(s, t)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/multipledispatch/dispatcher.py", line 243, in __call__
+    return func(*args, **kwargs)
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/sets/handlers/intersection.py", line 432, in _
+    if a.start < b.start:
+  File "/root/miniconda3/envs/luffy/lib/python3.10/site-packages/sympy/core/relational.py", line 516, in __bool__
+    raise TypeError("cannot determine truth value of Relational")
+TypeError: cannot determine truth value of Relational
+step:26 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:14.000 - batch/solved:0.508 - batch/failed:0.492 - batch/on_solved:0.437 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:246015.000 - global_seqlen/max:343905.000 - global_seqlen/minmax_diff:97890.000 - global_seqlen/balanced_min:295031.000 - global_seqlen/balanced_max:295032.000 - global_seqlen/mean:295031.375 - actor/off_pg_loss:0.021 - actor/on_pg_loss:0.100 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.415 - actor/on_policy_prob:0.914 - actor/off_ratio_mean:0.415 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.217 - actor/pg_loss:0.123 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.540 - mfu/actor:0.462 - actor/lr:0.000 - critic/score/mean:0.508 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.508 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.016 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.016 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:2059.651 - response_length/max:8192.000 - response_length/min:68.000 - response_length/clip_ratio:0.035 - on_off_metrics/on_response_length_mean:1784.647 - on_off_metrics/off_response_length_mean:3984.680 - on_off_metrics/on_score:0.438 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:245.281 - prompt_length/max:996.000 - prompt_length/min:172.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:259.512 - timing_s/old_log_prob:30.279 - timing_s/adv:38.727 - timing_s/update_actor:104.079 - timing_s/step:402.593 - timing_per_token_ms/update_actor:0.044 - timing_per_token_ms/gen:0.123 - timing_per_token_ms/adv:0.016
+step:27 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:12.000 - batch/solved:0.515 - batch/failed:0.485 - batch/on_solved:0.445 - batch/off_solved:1.000 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:245212.000 - global_seqlen/max:371757.000 - global_seqlen/minmax_diff:126545.000 - global_seqlen/balanced_min:331819.000 - global_seqlen/balanced_max:331820.000 - global_seqlen/mean:331819.750 - actor/off_pg_loss:0.013 - actor/on_pg_loss:0.133 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.314 - actor/on_policy_prob:0.919 - actor/off_ratio_mean:0.314 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.207 - actor/pg_loss:0.178 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.542 - mfu/actor:0.455 - actor/lr:0.000 - critic/score/mean:0.515 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.515 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:-0.008 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:-0.008 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:2349.475 - response_length/max:8192.000 - response_length/min:68.000 - response_length/clip_ratio:0.059 - on_off_metrics/on_response_length_mean:2103.746 - on_off_metrics/off_response_length_mean:4069.578 - on_off_metrics/on_score:0.445 - on_off_metrics/off_score:1.000 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:242.867 - prompt_length/max:515.000 - prompt_length/min:183.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:274.549 - timing_s/old_log_prob:30.971 - timing_s/adv:36.771 - timing_s/update_actor:119.954 - timing_s/step:431.565 - timing_per_token_ms/update_actor:0.045 - timing_per_token_ms/gen:0.114 - timing_per_token_ms/adv:0.014
+step:28 - batch/avg_prefix_ratio:0.125 - batch/solve_none:1.000 - batch/solve_none_format:0.000 - batch/solve_all:7.000 - batch/solved:0.476 - batch/failed:0.524 - batch/on_solved:0.402 - batch/off_solved:0.992 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:293471.000 - global_seqlen/max:370580.000 - global_seqlen/minmax_diff:77109.000 - global_seqlen/balanced_min:329540.000 - global_seqlen/balanced_max:329541.000 - global_seqlen/mean:329540.250 - actor/off_pg_loss:0.024 - actor/on_pg_loss:0.178 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.418 - actor/on_policy_prob:0.908 - actor/off_ratio_mean:0.418 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.229 - actor/pg_loss:0.188 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.591 - mfu/actor:0.457 - actor/lr:0.000 - critic/score/mean:0.476 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.476 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:-0.004 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:-0.004 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:2325.955 - response_length/max:8192.000 - response_length/min:320.000 - response_length/clip_ratio:0.038 - on_off_metrics/on_response_length_mean:2061.556 - on_off_metrics/off_response_length_mean:4176.750 - on_off_metrics/on_score:0.402 - on_off_metrics/off_score:0.992 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:248.578 - prompt_length/max:452.000 - prompt_length/min:182.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:288.399 - timing_s/old_log_prob:30.992 - timing_s/adv:36.548 - timing_s/update_actor:118.129 - timing_s/step:443.342 - timing_per_token_ms/update_actor:0.045 - timing_per_token_ms/gen:0.121 - timing_per_token_ms/adv:0.014
+step:29 - batch/avg_prefix_ratio:0.125 - batch/solve_none:1.000 - batch/solve_none_format:0.000 - batch/solve_all:12.000 - batch/solved:0.452 - batch/failed:0.548 - batch/on_solved:0.375 - batch/off_solved:0.992 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:276564.000 - global_seqlen/max:377322.000 - global_seqlen/minmax_diff:100758.000 - global_seqlen/balanced_min:320430.000 - global_seqlen/balanced_max:320431.000 - global_seqlen/mean:320430.375 - actor/off_pg_loss:0.024 - actor/on_pg_loss:0.155 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.410 - actor/on_policy_prob:0.920 - actor/off_ratio_mean:0.410 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.203 - actor/pg_loss:0.195 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.587 - mfu/actor:0.481 - actor/lr:0.000 - critic/score/mean:0.452 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.452 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.017 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.017 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:2272.769 - response_length/max:8192.000 - response_length/min:243.000 - response_length/clip_ratio:0.045 - on_off_metrics/on_response_length_mean:2024.854 - on_off_metrics/off_response_length_mean:4008.172 - on_off_metrics/on_score:0.375 - on_off_metrics/off_score:0.992 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:230.594 - prompt_length/max:425.000 - prompt_length/min:181.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:277.613 - timing_s/old_log_prob:31.231 - timing_s/adv:38.025 - timing_s/update_actor:109.010 - timing_s/step:424.920 - timing_per_token_ms/update_actor:0.043 - timing_per_token_ms/gen:0.119 - timing_per_token_ms/adv:0.015
+step:30 - batch/avg_prefix_ratio:0.125 - batch/solve_none:0.000 - batch/solve_none_format:0.000 - batch/solve_all:11.000 - batch/solved:0.509 - batch/failed:0.491 - batch/on_solved:0.441 - batch/off_solved:0.984 - critic/kl:0.000 - critic/kl_coeff:0.000 - global_seqlen/min:257219.000 - global_seqlen/max:402799.000 - global_seqlen/minmax_diff:145580.000 - global_seqlen/balanced_min:314558.000 - global_seqlen/balanced_max:314559.000 - global_seqlen/mean:314558.750 - actor/off_pg_loss:0.016 - actor/on_pg_loss:0.090 - actor/off_pg_clipfrac:0.000 - actor/off_policy_prob:0.352 - actor/on_policy_prob:0.916 - actor/off_ratio_mean:0.352 - actor/off_ratio_max_clip_frac:0.000 - actor/off_ratio_min_clip_frac:0.000 - actor/entropy_loss:0.215 - actor/pg_loss:0.126 - actor/pg_clipfrac:0.000 - actor/ppo_kl:-0.000 - actor/grad_norm:0.531 - mfu/actor:0.476 - actor/lr:0.000 - critic/score/mean:0.509 - critic/score/max:1.000 - critic/score/min:0.000 - critic/rewards/mean:0.509 - critic/rewards/max:1.000 - critic/rewards/min:0.000 - critic/advantages/mean:0.007 - critic/advantages/max:0.875 - critic/advantages/min:-0.875 - critic/returns/mean:0.007 - critic/returns/max:0.875 - critic/returns/min:-0.875 - response_length/mean:2220.412 - response_length/max:8192.000 - response_length/min:254.000 - response_length/clip_ratio:0.043 - on_off_metrics/on_response_length_mean:1954.730 - on_off_metrics/off_response_length_mean:4080.188 - on_off_metrics/on_score:0.441 - on_off_metrics/off_score:0.984 - on_off_metrics/off_on_example_ratio:0.143 - prompt_length/mean:237.078 - prompt_length/max:503.000 - prompt_length/min:182.000 - prompt_length/clip_ratio:0.000 - timing_s/gen:271.428 - timing_s/old_log_prob:33.502 - timing_s/adv:40.157 - timing_s/update_actor:107.943 - timing_s/step:419.852 - timing_per_token_ms/update_actor:0.043 - timing_per_token_ms/gen:0.119 - timing_per_token_ms/adv:0.016
