@@ -19,7 +19,7 @@ export MODEL_PATH=Elliott/Qwen2.5-Math-7B-16k-think
 export DATA_DIR=/root/my_code-/data
 export EXP_NAME=LUFFY_HARD_OFF_POLICY
 export WANDB_API_KEY="021f6a5d9656cc96377b084a6dce1d236cad3f7e"
-export WANDB_PROJECT="luffy-math-test"
+export WANDB_PROJECT="luffy-math-test-hard"
 
 cd $ROOT/luffy/verl/
 
